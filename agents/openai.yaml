@@ -1,6 +1,6 @@
 interface:
-  display_name: "AI 公文与职场写作"
-  short_description: "按文种、受众与行动目标起草和修改可执行的公文职场材料"
-  default_prompt: "使用 $ai-gongwen-writing 根据这些素材选择合适文种并起草成稿，不补造事实。"
+  display_name: "AI 公文与职场写作 · 双通道"
+  short_description: "按文种、受众与行动目标起草和修改公文职场材料，支持量化参数自检与法定公文合规核对"
+  default_prompt: "使用 $ai-gongwen-writing 判断文种与写作域，根据这些素材选择合适通道起草成稿，不补造事实，并给出自检结果与占位符汇总。"
 policy:
   allow_implicit_invocation: true
