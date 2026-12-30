@@ -13,7 +13,11 @@
     {"query": "报告中能不能顺带请上级批一下经费？", "should_trigger": true},
     {"query": "这份通知的标题、主送机关和成文日期格式规范吗？", "should_trigger": true},
     {"query": "把这篇稿子改得更有公文味，先给我客观偏差。", "should_trigger": true},
+    {"query": "给实习单位写个函，商量接收学生实习。", "should_trigger": true},
+    {"query": "拟推荐名单要公示，帮我写一份公示。", "should_trigger": true},
+    {"query": "帮我写年度考核个人总结。", "should_trigger": true},
     {"query": "给同事写一句请假微信。", "should_trigger": false},
+    {"query": "帮我写国家自然科学基金申请书的立项依据。", "should_trigger": false},
     {"query": "修改论文 Introduction 的学术表达。", "should_trigger": false},
     {"query": "分析这个项目是否值得投资。", "should_trigger": false},
     {"query": "用 Python 把这段列表按第二列排序并写单测。", "should_trigger": false}

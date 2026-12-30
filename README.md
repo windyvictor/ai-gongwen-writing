@@ -17,7 +17,7 @@ Official writing fails early when the wrong genre is chosen, when invented facts
 - AI compliance checks: classified material stays off public models, policy citations are verified against official sources, AI drafts are never treated as final
 - Three unified placeholder forms, summarised with every delivery
 
-**Workflow:** identify action and reader → choose genre and writing domain → verify facts and clearance → draft through both channels → checklist review + script review → deliver.
+**Workflow:** routine documents (notices, short requests, letters, replies, public notices, certificates) take a fast path and return the text plus a list of missing items. Long or high-stakes documents take a full path: choose genre and domain → gather and clear facts → draft → checklist and script review → deliver.
 
 ## Use it for
 
@@ -35,12 +35,14 @@ Where the two merged methodologies disagreed — delivery mode, placeholders, an
 
 ## Contents
 
-- `SKILL.md`: workflow, four writing domains, routing, hard rules, delivery contract
+- `SKILL.md`: fast and full paths, writing rules, the single file index, delivery
 - `references/00-*.md` – `25-*.md`: genre guides, prompt patterns, input templates, formatting, decision tree, checklists, workplace writing
 - `references/26-*`: statutory genres, handling rules, punctuation and numeral conventions
-- `references/27-*`: dual-channel routing and conflict resolution
+- `references/27-*`: writing domains, corpus usage and conflict resolution
 - `references/28-*`: AI compliance red lines and common official-document errors
 - `references/29-*`: revision priorities, script interpretation, methodology statement
+- `references/30-*`: formulas, short examples and common errors for requests, reports, letters, replies, opinions, decisions, announcements and minutes
+- `references/31-*`: common university documents
 - `references/corpus/`: parameter card, title and sentence pattern libraries, corpus DNA documents, 22 synthetic model essays, 7 authentic government documents
 - `scripts/check_params.py`: parameter checker (Python standard library only)
 - `evals/`: trigger queries and behavioural boundary cases
@@ -78,6 +80,7 @@ Where these two skills disagreed — delivery mode, placeholders, antithetical h
 - 《生成式人工智能服务管理暂行办法》 https://www.gov.cn/zhengce/202311/content_6917778.htm and 《人工智能生成合成内容标识办法》 https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm → `28`
 - 《保守国家秘密法》 art. 31, 《政务领域人工智能大模型部署应用指引》 (2025-10), 国家保密局「保密观」 reminders → `28`
 - Local government error circulars and document-rejection rules (Dazhou, Ningde, Xiantao, Shanghai Baoshan), the Zhengzhou municipal confidentiality notice, official media commentary on AI-assisted drafting → `26`, `28`
+- Ministry of Education document rules, the 2024 burden-reduction rules, and published university templates and training materials → `26` §5, `30`, `31`
 - Seven authentic documents published on gov.cn, stored under `references/corpus/参考/法定公文样例/` → layout samples only, not normative sources
 
 **Original work in this project**: engineering in `15`/`17`/`18`, the four writing domains and dual-channel routing, conflict resolution (`27`), P0/P1/P2 revision grades (`29`), the genre decision tree, the `SKILL.md` workflow and delivery contract, and `evals/`.
